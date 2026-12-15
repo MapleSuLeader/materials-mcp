@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.maplesuleader/materials-mcp",
+  "title": "US Construction Material Prices",
+  "description": "US construction material price indices (BLS/FRED, 33 series) for AI agents — lumber, rebar, cement, wire, copper and more, no API key required.",
+  "repository": {
+    "url": "https://github.com/MapleSuLeader/materials-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/maplesuleader/materials-mcp:0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
