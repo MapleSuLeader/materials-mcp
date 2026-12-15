@@ -1,6 +1,7 @@
 # materials-mcp
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/maplesuleader/materials-mcp)
+[![View on Glama](https://glama.ai/mcp/servers/MapleSuLeader/materials-mcp/badge)](https://glama.ai/mcp/servers/MapleSuLeader/materials-mcp)
 
 **US construction material prices for AI agents — free, 33 FRED series via MCP.**
 
@@ -39,6 +40,11 @@ Wire into Claude Code (project `.mcp.json`) or Cursor (`~/.cursor/mcp.json`):
   }
 }
 ```
+
+## Directory listings
+
+- **Glama**: [glama.ai/mcp/servers/MapleSuLeader/materials-mcp](https://glama.ai/mcp/servers/MapleSuLeader/materials-mcp) — browse all 3 tools, check the quality score, or test the server online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+- **mcpservers.org**: [mcpservers.org/servers/maplesuleader/materials-mcp](https://mcpservers.org/servers/maplesuleader/materials-mcp)
 
 ## Demo (real terminal output, 2026-11-02)
 
