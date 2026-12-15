@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.maplesuleader/materials-mcp",
+  "name": "io.github.MapleSuLeader/materials-mcp",
   "title": "US Construction Material Prices",
   "description": "US construction material price indices for AI agents — 33 BLS/FRED series, no API key.",
   "repository": {

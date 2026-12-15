@@ -1,7 +1,7 @@
 FROM python:3.11-slim
 WORKDIR /app
 # Official MCP Registry ownership verification (see server.json "name")
-LABEL io.modelcontextprotocol.server.name="io.github.maplesuleader/materials-mcp"
+LABEL io.modelcontextprotocol.server.name="io.github.MapleSuLeader/materials-mcp"
 RUN pip install --no-cache-dir "mcp>=2.0" fastapi uvicorn
 COPY server.py requirements.txt ./
 EXPOSE 8000
